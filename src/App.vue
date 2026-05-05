@@ -9,7 +9,7 @@
         <div class="logo-square">
           <div class="cross"></div>
         </div>
-        <h2>MUB-CLINIC</h2>
+        <h2>KIZIBA-CLINIC</h2>
       </div>
 
       <router-link to="/">📊 Dashboard</router-link>
@@ -23,7 +23,7 @@
     <div class="content">
 
       <div class="page-title">
-        MUB-CLINIC DASHBOARD
+        KIZIBA-CLINIC DASHBOARD
       </div>
 
       <router-view />
